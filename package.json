@@ -1,0 +1,131 @@
+{
+  "name": "human-os-reborn",
+  "version": "2.3.0",
+  "description": "HumanOS - Professional Assessment Platform | 专业测评网站集合平台",
+  "author": {
+    "name": "HumanOS Team",
+    "email": "contact@humanos.dev",
+    "url": "https://github.com/badhope"
+  },
+  "license": "CC-BY-NC-4.0",
+  "type": "module",
+  "private": false,
+  "homepage": "https://humanos.dpdns.org",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/badhope/HumanOS.git"
+  },
+  "bugs": {
+    "url": "https://github.com/badhope/HumanOS/issues"
+  },
+  "keywords": [
+    "assessment-platform",
+    "personality-test",
+    "psychological-test",
+    "skill-assessment",
+    "online-quiz",
+    "mbti",
+    "career-planning",
+    "ability-test",
+    "personality-analysis",
+    "react",
+    "typescript",
+    "vite",
+    "tailwindcss",
+    "web-app",
+    "open-source",
+    "测评平台",
+    "人格测试",
+    "心理测评",
+    "技能评估"
+  ],
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src",
+    "lint:fix": "eslint src --fix",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css,json}\"",
+    "format:check": "prettier --check \"src/**/*.{ts,tsx,css,json}\"",
+    "clean": "rm -rf dist node_modules/.vite",
+    "prepare": "husky install || true",
+    "init": "node scripts/init.js",
+    "template:graduation": "node scripts/init.js --type=graduation",
+    "template:enterprise": "node scripts/init.js --type=enterprise",
+    "template:personal": "node scripts/init.js --type=personal",
+    "create:assessment": "node scripts/create-assessment.js",
+    "docs:serve": "npx serve docs",
+    "analyze": "npx vite-bundle-visualizer"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.92.0",
+    "@react-three/fiber": "^8.15.11",
+    "@use-gesture/react": "^10.3.0",
+    "canvas-confetti": "^1.9.2",
+    "clsx": "^2.0.0",
+    "framer-motion": "^10.16.5",
+    "gsap": "^3.12.3",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "lenis": "^1.0.42",
+    "lucide-react": "^0.294.0",
+    "qrcode.react": "^4.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-icons": "^5.6.0",
+    "react-router-dom": "^6.20.0",
+    "recharts": "^2.10.3",
+    "tailwind-merge": "^2.1.0",
+    "three": "^0.158.0",
+    "zod": "^3.22.4",
+    "zustand": "^4.4.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@types/canvas-confetti": "^1.6.4",
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "@types/three": "^0.158.0",
+    "@typescript-eslint/eslint-plugin": "^8.58.0",
+    "@typescript-eslint/parser": "^8.58.0",
+    "@vitejs/plugin-react": "^4.2.0",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.4",
+    "globals": "^17.4.0",
+    "husky": "^8.0.3",
+    "lint-staged": "^15.1.0",
+    "postcss": "^8.4.32",
+    "prettier": "^3.1.0",
+    "tailwindcss": "^3.3.6",
+    "typescript": "^5.2.2",
+    "vite": "^5.0.0"
+  },
+  "lint-staged": {
+    "*.{ts,tsx}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{css,json,md}": [
+      "prettier --write"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
